@@ -1,9 +1,10 @@
 # Recent Advances in Data-Driven Polarization-Based 3D Imaging: From Physics Models to Neural Implicit Representations
 
----
-
-
 <div align="center">
+
+🎉 **Our paper has been accepted for publication!**
+
+[![IEEE Xplore](https://img.shields.io/badge/Paper-IEEE%20Xplore-00629B?logo=ieee)](https://ieeexplore.ieee.org/abstract/document/11846298)
 
 [English](./README.md) | [中文](./README_zh.md)
 
